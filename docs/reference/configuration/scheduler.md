@@ -131,6 +131,23 @@ scheduler:
   #   # certificate chain and hostname.
   #   insecureSkipVerify: false
 
+# Scheduler cache. It keeps the image manifests that the peers announce, which
+# resolve the manifest tags when proxy.manifestTagCache is enabled in dfdaemon.
+# The local cache is in front of redis, and it is the only cache if redis is
+# not configured.
+cache:
+  # Redis cache configure.
+  redis:
+    # Cache ttl configure. A tag resolves to the announced image manifest
+    # until its ttl expires, even if the tag is updated in the registry.
+    ttl: 720h
+  # Local cache configure.
+  local:
+    # LFU cache size. A record takes about 500 bytes.
+    size: 100000
+    # Cache ttl configure.
+    ttl: 168h
+
 # Dynamic data configuration.
 dynConfig:
   # Dynamic config refresh interval.
