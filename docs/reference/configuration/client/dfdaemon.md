@@ -355,6 +355,15 @@ proxy:
   # # If registry use self-signed cert, the client should set the
   # # cert for the registry mirror.
   # cert: ""
+  manifestTagCache:
+    # enable indicates whether to enable the manifest tag cache. The proxy responds to the HEAD
+    # request for the manifest referenced by a tag (e.g., /v2/<name>/manifests/<tag>) with the
+    # image manifest in the scheduler first. If the scheduler does not have it, the proxy resolves
+    # the tag by the registry and announces the image manifest to the scheduler. The pull works
+    # by the tag when the registry is unavailable, but the tag resolves to the announced image
+    # manifest until it expires in the cache of the scheduler (`cache` in the scheduler
+    # configuration), even if the tag is updated in the registry.
+    enable: false
   # disableBackToSource indicates whether disable to download back-to-source when download failed.
   disableBackToSource: false
   # prefetch pre-downloads full of the task when download with range request.
