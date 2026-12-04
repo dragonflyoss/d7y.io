@@ -225,7 +225,7 @@ module.exports = {
         'advanced-guides/rate-limit',
         'advanced-guides/leech',
         'advanced-guides/blocklist',
-        'advanced-guides/registry-failover',
+        'advanced-guides/pull-images-without-registry',
         'advanced-guides/personal-access-tokens',
       ],
     },

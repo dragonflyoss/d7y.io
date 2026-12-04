@@ -1,7 +1,7 @@
 ---
-id: registry-failover
-title: Registry Failover
-slug: /advanced-guides/registry-failover/
+id: pull-images-without-registry
+title: Pull Images Without Registry
+slug: /advanced-guides/pull-images-without-registry/
 ---
 
 This document describes how Dragonfly pulls the images when the registry is unavailable. The proxy of
@@ -11,6 +11,10 @@ pulled only if it has been pulled in the cluster before, and its tasks are still
 - Pull by digest works by default, it requires the client `v1.5.15` or later.
 - Pull by tag requires the manifest tag cache, it requires the scheduler `v2.5.5` and the client
   `v1.5.15` or later.
+
+The following diagram illustrates the requests to pull an image by tag when the registry is unavailable.
+
+![pull](../resource/advanced-guides/pull-images-without-registry/pull.svg)
 
 ## Pull by digest {#pull-by-digest}
 
