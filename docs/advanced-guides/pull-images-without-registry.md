@@ -12,7 +12,7 @@ pulled only if it has been pulled in the cluster before, and its tasks are still
 - Pull by tag requires the manifest tag cache, it requires the scheduler `v2.5.5` and the client
   `v1.5.15` or later.
 
-The following diagram illustrates the requests to pull an image by tag when the registry is unavailable.
+The following diagram illustrates the requests to pull an image by tag or by digest when the registry is unavailable.
 
 ![pull](../resource/advanced-guides/pull-images-without-registry/pull.svg)
 
