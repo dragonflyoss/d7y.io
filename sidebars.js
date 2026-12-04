@@ -225,7 +225,7 @@ module.exports = {
         'advanced-guides/rate-limit',
         'advanced-guides/leech',
         'advanced-guides/blocklist',
-        'advanced-guides/manifest-tag-cache',
+        'advanced-guides/registry-failover',
         'advanced-guides/personal-access-tokens',
       ],
     },
