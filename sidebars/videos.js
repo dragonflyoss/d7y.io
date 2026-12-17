@@ -33,6 +33,7 @@ module.exports = {
           label: 'Sessions in Chinese',
           collapsed: false,
           items: [
+            'sessions/zh/2026-12-08',
             'sessions/zh/2026-09-25',
             'sessions/zh/2026-09-24',
             'sessions/zh/2025-06-10',
