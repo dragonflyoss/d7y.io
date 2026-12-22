@@ -431,6 +431,13 @@ backend:
   # does not complete within this time window, the operation will be canceled and
   # treated as a failure.
   putTimeout: 900s
+  # insecureSkipVerify indicates whether to skip verifying the server certificate of the backend.
+  # When set to false (default), the server certificate is verified against the system trust store
+  # and optional caCert.
+  insecureSkipVerify: false
+  # # caCert is the root CA cert path with PEM format for the backend, trusted in addition
+  # # to the system trust store. It is only used when insecureSkipVerify is false.
+  # caCert: /etc/ssl/certs/ca.crt
 
 # tracing is the tracing configuration for dfdaemon.
 # tracing:
