@@ -41,6 +41,12 @@ server:
   # Supported values: "debug", "info", "warn", "error", "panic", "fatal"
   logLevel: "info"
 
+  # logFormat specifies the format of the console logs for the scheduler, used when console is true.
+  # "json" prints one JSON object per line. Log files are always JSON.
+  # Default: "console"
+  # Supported values: "console", "json"
+  logFormat: "console"
+
   # logMaxSize specifies maximum size in megabytes of log files before rotation for the scheduler.
   # Default: 1024
   logMaxSize: 1024
